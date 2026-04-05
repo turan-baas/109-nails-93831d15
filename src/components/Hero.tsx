@@ -10,7 +10,7 @@ export default function Hero() {
         className="absolute inset-0"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1610992015732-2449b0ae43e4?auto=format&fit=crop&w=1920&q=80')",
+            "url('https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1920&q=80')",
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -21,7 +21,7 @@ export default function Hero() {
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(to bottom, rgba(35,30,28,0.55) 0%, rgba(35,30,28,0.75) 100%)",
+            "linear-gradient(to bottom, rgba(35,30,28,0.45) 0%, rgba(35,30,28,0.65) 100%)",
         }}
       />
 
