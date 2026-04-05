@@ -5,91 +5,25 @@ export default function Hero() {
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
       style={{ background: "var(--color-primary)" }}
     >
-      {/* Background gradient mesh */}
-      <div className="absolute inset-0">
-        <div
-          className="absolute inset-0 animate-gradient"
-          style={{
-            background:
-              "radial-gradient(ellipse at 20% 50%, rgba(196,145,123,0.25) 0%, transparent 50%), radial-gradient(ellipse at 80% 20%, rgba(196,145,123,0.15) 0%, transparent 50%), radial-gradient(ellipse at 50% 80%, rgba(196,145,123,0.1) 0%, transparent 50%)",
-            backgroundSize: "200% 200%",
-          }}
-        />
-      </div>
-
-      {/* Geometric shapes */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {/* Large circle */}
-        <div
-          className="absolute animate-float"
-          style={{
-            top: "10%",
-            right: "10%",
-            width: "350px",
-            height: "350px",
-            borderRadius: "50%",
-            border: "1px solid rgba(196,145,123,0.2)",
-          }}
-        />
-        {/* Small filled circle */}
-        <div
-          className="absolute animate-float-reverse"
-          style={{
-            bottom: "20%",
-            left: "8%",
-            width: "120px",
-            height: "120px",
-            borderRadius: "50%",
-            background: "rgba(196,145,123,0.1)",
-          }}
-        />
-        {/* Diagonal line */}
-        <div
-          className="absolute"
-          style={{
-            top: "15%",
-            left: "15%",
-            width: "200px",
-            height: "1px",
-            background: "rgba(196,145,123,0.15)",
-            transform: "rotate(-30deg)",
-          }}
-        />
-        {/* Accent dot */}
-        <div
-          className="absolute animate-float"
-          style={{
-            top: "60%",
-            right: "20%",
-            width: "12px",
-            height: "12px",
-            borderRadius: "50%",
-            background: "var(--color-accent)",
-            opacity: 0.6,
-          }}
-        />
-        {/* Rotating square */}
-        <div
-          className="absolute animate-float-reverse"
-          style={{
-            top: "30%",
-            left: "5%",
-            width: "80px",
-            height: "80px",
-            border: "1px solid rgba(196,145,123,0.12)",
-            transform: "rotate(45deg)",
-          }}
-        />
-        {/* Grid pattern overlay */}
-        <div
-          className="absolute inset-0 opacity-[0.03]"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle, #fff 1px, transparent 1px)",
-            backgroundSize: "40px 40px",
-          }}
-        />
-      </div>
+      {/* Background nail image */}
+      <div
+        className="absolute inset-0"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1610992015732-2449b0ae43e4?auto=format&fit=crop&w=1920&q=80')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          backgroundRepeat: "no-repeat",
+        }}
+      />
+      {/* Dark overlay for text readability */}
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(to bottom, rgba(35,30,28,0.55) 0%, rgba(35,30,28,0.75) 100%)",
+        }}
+      />
 
       {/* Content */}
       <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
